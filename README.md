@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 
 # 💫 About Me:
 Hey everybody! 👋 I'm Sergio, from Colombia.<br>Systems Engineer - Full-Stack Developer<br>
-- 🔭 I’m currently working on my personal projects in my free time.
-- 👯 I’m looking to collaborate on interesting open source projects.
+- 🔭 I’m currently working on my personal projects in my free time. 
+- 👯 I’m looking to collaborate on interesting open source projects. Exploring open source projects is very nice.
 - 📫 How to reach me: sergiop18@gmail.com
 - 😄 Pronouns: He/Him/His
 - ⚡ Hobbies: I love to watch youtube tutorials, movies, and, documentaries. I also enjoy swimming for hours or biking.
